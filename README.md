@@ -1,5 +1,14 @@
 # code-interview
 
+### Challenge 1: Code Review Prompt
+
+**Context:**
+We are working with a Radar class that collects measurements, calculates the average of these measurements, and processes strings and vectors of strings. Additionally, the class has a function to print a list of errors. The code contains examples of practices that force unnecessary copies, leading to suboptimal efficiency.
+
+**Instructions:**
+- review the code.
+- suggest improvements.
+
 ### Challenge 2: Shell Script Analysis
 
 **Task 1:** Analyze the provided shell script and describe its functionality.
