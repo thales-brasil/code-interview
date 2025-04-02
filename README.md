@@ -12,6 +12,7 @@ We are working with a Radar class that collects measurements, calculates the ave
 ### Challenge 2: Shell Script Analysis
 
 **Task 1:** Analyze the provided shell script and describe its functionality.
+
 **Instructions:**
 - Describe the purpose of each command.
 - Explain the overall functionality of the script.
