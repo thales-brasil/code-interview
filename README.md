@@ -37,7 +37,7 @@ rm "$temp_file"
 
 ### Challenge 3: Design Architecture
 
-Elabore um design simplificado de arquitetura para um profiler em C como uma biblioteca independente que será usada juntamente com a biblioteca "Recorder". A biblioteca "Recorder" roda um servidor TCP onde cada mensagem recebida é salva em um arquivo via `Recorder.deposit(message)`.
+Elabore um design simplificado de arquitetura para um Profiler em C como uma biblioteca independente que será usada juntamente com a biblioteca "Recorder". A biblioteca "Recorder" roda um servidor TCP que recebe mensagens e salva em um arquivo. Para usar a biblioteca Recorder, o usuario pode usar a função `Recorder.deposit(message)`, onde `message` pode ser uma estrutura de dados ou uma string.
  
 **Requisitos para o Profiler:**
 1. **Mínimo Overhead:** O profiler deve gerar o mínimo possível de overhead durante a execução.
@@ -48,6 +48,7 @@ Elabore um design simplificado de arquitetura para um profiler em C como uma bib
 Desenvolva um design de arquitetura para uma biblioteca de profiler em C. Esta biblioteca deverá:
 1. Medir o tempo de execução de funções e blocos de código com mínimo overhead.
 2. Permitir ao usuário habilitar ou desabilitar o profiler em tempo de compilação.
-3. Integrar-se eficientemente com a biblioteca "Recorder", onde cada mensagem é salva via `Recorder.deposit(message)`.
+3. Guardar as informações necessárias para calcular o tempo de execução de funções e blocos de código na mensagem que será enviada para a biblioteca "Recorder".
+4. Integrar-se com a biblioteca "Recorder", onde cada mensagem é salva via `Recorder.deposit(message)`.
  
-O usuário do profiler deverá ser capaz de criar instâncias do profiler e utilizar suas funcionalidades mantendo a performance e facilidade de uso do sistema.
+O usuário do profiler deverá ser capaz de utilizar as funcionalidades da biblioteca do Profiler, mantendo a performance do código.
