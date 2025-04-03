@@ -32,7 +32,7 @@ rm "$temp_file"
 **Task 2:** Analyse the following commands and explain what they do:
 
 1. `find /home/user -type f -mtime -7 | xargs grep -l "pattern"`
-2. `command 2>&1 > logfile.log`
+2. `2>&1 > /dev/null`
 3. `df -h | grep '^/dev/'`
 
 ### Challenge 3: Design Architecture
